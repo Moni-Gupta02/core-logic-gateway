@@ -1,0 +1,16 @@
+{
+  "name": "project-standards",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "core-logic": "node ./core_logic_doc.mjs",
+    "slack": "node ./slack_app.mjs"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "@slack/bolt": "^4.4.0",
+    "dotenv": "^17.2.2",
+    "googleapis": "^156.0.0",
+    "pg": "^8.16.3"
+  }
+}
